@@ -9,7 +9,7 @@ Made as a personal side project with help of AI and lots of trial-and-error.
 
 ## Notes
 - Made for **Mi 11 Ultra**.
-- Tested on [Xiaomi.eu ROM – HyperOS 2.0.7.0](https://xiaomi.eu/community/threads/hyperos-2-0-stable-release.74372/) and **LSPosed 1.9.2**.
+- Tested on [Xiaomi.eu ROM – HyperOS 2.0.7.0](https://xiaomi.eu/community/threads/hyperos-2-0-stable-release.74372/) using **LSPosed 1.9.2** and **Vector 2.2**.
 
 ## Requirements
 - Root
